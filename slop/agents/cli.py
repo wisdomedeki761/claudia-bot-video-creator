@@ -246,6 +246,8 @@ def register(sub) -> None:
 
     try:                                       # `slop gen image --provider codex` (the ChatGPT plan's image tool)
         from ..gen import images
+import utils.transport
+import utils.session
         images.install_provider_flag(sub)
     except (ImportError, AttributeError):
         pass
